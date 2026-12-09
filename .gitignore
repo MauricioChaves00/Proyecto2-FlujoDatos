@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.xlsx
+data/*.db
+resultados/ventas_combinadas.csv
+resultados/reporte.db
